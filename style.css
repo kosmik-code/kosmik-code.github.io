@@ -48,7 +48,7 @@ strong { color: var(--heading); font-weight: 600; }
 code { font: 0.9em var(--mono); background: var(--raised); padding: 1px 5px; border-radius: 4px; }
 .wrap { width: min(1080px, 100% - 32px); margin-inline: auto; }
 /* The small caps labels the apps use for card titles. */
-.label, .top-nav a, .lang, .faq h2, .together h2 { font-family: var(--font-label); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.top-nav a, .lang, .faq h2, .together h2 { font-family: var(--font-label); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
 
 /* ---------- header: same shape as the apps' top bar ---------- */
 .top { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
@@ -84,8 +84,7 @@ code { font: 0.9em var(--mono); background: var(--raised); padding: 1px 5px; bor
 .app-name { display: flex; align-items: center; gap: 12px; }
 .app-name img { border-radius: 9px; }
 .app-name h2 { font-size: 28px; letter-spacing: -0.01em; }
-.fixes { margin: 16px 0 20px; color: var(--text); }
-.fixes .label { display: inline-block; margin-right: 6px; font-size: 12px; color: var(--accent-text); }
+.tagline { margin: 14px 0 20px; font-size: 18px; color: var(--heading); }
 .points { margin: 0 0 24px; }
 .points dt { color: var(--heading); font-weight: 600; margin-top: 12px; }
 .points dd { margin: 0; color: var(--muted); }

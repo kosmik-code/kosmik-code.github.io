@@ -2,17 +2,16 @@
 
 const ES = {
   "nav.faq": "Preguntas",
-  "intro.title": "Hago streams como Kosmik, y estas son las herramientas que armé para eso.",
-  "intro.lede": "Tres apps chiquitas para Windows que quedan en la bandeja y se encargan de las tareas de OBS que hacía a mano. Son gratis, el código está en GitHub y todo corre en tu propia PC.",
+  "intro.title": "Herramientas gratis que se encargan de las tareas de OBS alrededor de un stream.",
+  "intro.lede": "Tres apps chiquitas para Windows que esperan en la bandeja: una muestra tu llamada de Discord en el stream, otra reacomoda tu escena para cada juego, y otra abre tus programas de stream. Gratis, de código abierto, y todo corre en tu propia PC.",
   "voice.short": "Quién habla en tu llamada de Discord, en el stream",
   "layouts.short": "Acomoda tus fuentes de OBS para cada juego",
   "stagehand.short": "Abre tus programas de stream cuando abrís OBS",
-  "fixes": "El problema",
   "dl": "Descargar para Windows",
   "guide": "Cómo configurarla",
   "src": "Código fuente",
 
-  "voice.fixes": "El overlay de StreamKit de Discord funciona, pero hacer que combine con tu stream es pelearse con CSS.",
+  "voice.tagline": "Muestra quién habla en tu llamada de Discord, directo en tu stream, con el estilo que elijas.",
   "voice.p1t": "Tus imágenes, o los avatares de Discord",
   "voice.p1": "Una imagen distinta para hablando, en silencio, muteado y ensordecido, así que también sirve para PNGtubers.",
   "voice.p2t": "Plantillas que podés ajustar",
@@ -24,7 +23,7 @@ const ES = {
   "voice.needs": "Windows 10 u 11, Discord de escritorio y OBS.",
   "voice.cap": "El editor, con la vista previa simulando una llamada.",
 
-  "layouts.fixes": "Una copia de la misma escena para cada juego, y arreglarlas todas cada vez que movés la cámara.",
+  "layouts.tagline": "Una sola escena que se reacomoda para cada juego, en vez de una copia por juego para mantener al día.",
   "layouts.p1t": "Una sola escena en vivo",
   "layouts.p1": "Abrís un juego y tu cámara, chat y alertas se deslizan a donde las pusiste para ese juego. Lo cerrás y volvés a tu layout de charla.",
   "layouts.p2t": "La captura sigue al juego",
@@ -36,7 +35,7 @@ const ES = {
   "layouts.needs": "Windows 10 u 11, y OBS 28 o más nuevo.",
   "layouts.cap": "Se acaba de abrir Elden Ring, así que su layout está en pantalla.",
 
-  "stagehand.fixes": "Abrir Streamer.bot, Speaker.bot y el resto a mano antes de cada stream, y olvidarte de alguno.",
+  "stagehand.tagline": "Abre OBS y todo lo demás que necesita tu stream, en orden, para que no se te olvide nada.",
   "stagehand.p1t": "En orden",
   "stagehand.p1": "Cada programa arranca cuando el anterior está listo. Los que ya están abiertos los deja tranquilos.",
   "stagehand.p2t": "Un tablero de estado",
