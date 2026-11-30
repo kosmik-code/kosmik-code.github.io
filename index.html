@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kosmik tools</title>
+  <meta name="description" content="Free, local Windows tools for streamers: a Discord voice overlay for OBS, per-game OBS layouts, and a launcher that starts your stream software when OBS opens.">
+  <meta property="og:title" content="Kosmik tools">
+  <meta property="og:description" content="Free, local Windows tools for streamers. No accounts, no cloud.">
+  <meta property="og:image" content="https://kosmik-code.github.io/img/voice.png">
+  <link rel="icon" href="img/kosmik.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#top"><img src="img/kosmik.svg" alt="" width="26" height="26"><span>Kosmik</span></a>
+      <nav class="top-nav" aria-label="Apps">
+        <a href="#voice">Voice</a>
+        <a href="#layouts">Layouts</a>
+        <a href="#stagehand">Stagehand</a>
+      </nav>
+      <button class="lang" type="button" id="lang" aria-label="Español">ES</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Free tools for streamers</p>
+      <h1 data-i18n="hero.title">Small apps that take the busywork out of going live.</h1>
+      <p class="lede" data-i18n="hero.lede">Three tiny Windows tray apps that work with OBS. They run on your own PC: no accounts, no cloud, nothing to host. Each one is a 2.5 MB download and updates itself with one click.</p>
+
+      <ul class="picker">
+        <li><a href="#voice" class="pick">
+          <img src="img/voice.svg" alt="" width="56" height="56">
+          <span><strong>Kosmik Voice</strong><span data-i18n="voice.short">Who's talking in your Discord call, on stream</span></span>
+        </a></li>
+        <li><a href="#layouts" class="pick">
+          <img src="img/layouts.svg" alt="" width="56" height="56">
+          <span><strong>Kosmik Layouts</strong><span data-i18n="layouts.short">Your OBS scene rearranges itself for each game</span></span>
+        </a></li>
+        <li><a href="#stagehand" class="pick">
+          <img src="img/stagehand.svg" alt="" width="56" height="56">
+          <span><strong>Kosmik Stagehand</strong><span data-i18n="stagehand.short">Starts your stream software when OBS opens</span></span>
+        </a></li>
+      </ul>
+    </section>
+
+    <!-- ===================================================== Voice -->
+    <section class="app wrap" id="voice">
+      <div class="app-text">
+        <div class="app-name"><img src="img/voice.svg" alt="" width="44" height="44"><h2>Kosmik Voice</h2></div>
+        <p class="tagline" data-i18n="voice.tagline">Show who's talking in your Discord call, right on your stream.</p>
+        <ul class="points">
+          <li data-i18n="voice.p1"><strong>Your own pictures</strong> or Discord avatars, with a different image for talking, idle, muted and deafened. PNGtuber setups work too.</li>
+          <li data-i18n="voice.p2"><strong>Ready-made looks:</strong> a bottom row, a side column, a squad grid, speech bubbles, only whoever is talking… in five styles.</li>
+          <li data-i18n="voice.p3"><strong>One click into OBS:</strong> <em>Add it to OBS</em> creates the source in your scene, with the right size.</li>
+          <li data-i18n="voice.p4"><strong>Private:</strong> it talks to your own Discord app. No bot joins your call and nothing is uploaded.</li>
+        </ul>
+        <div class="get" data-repo="kosmik-voice">
+          <a class="btn primary dl" href="https://github.com/kosmik-code/kosmik-voice/releases/latest"><span data-i18n="dl">Download for Windows</span><small class="dl-meta"></small></a>
+          <a class="btn" href="https://github.com/kosmik-code/kosmik-voice#set-it-up" data-i18n="guide">Setup guide</a>
+        </div>
+        <p class="needs" data-i18n="voice.needs">Needs Windows 10 or 11, the Discord desktop app and OBS.</p>
+      </div>
+      <figure class="shot"><img src="img/voice.png" alt="The Kosmik Voice editor: presets on the left and a live preview of the overlay on the right" width="1440" height="900" loading="lazy"></figure>
+    </section>
+
+    <!-- ===================================================== Layouts -->
+    <section class="app wrap flip" id="layouts">
+      <div class="app-text">
+        <div class="app-name"><img src="img/layouts.svg" alt="" width="44" height="44"><h2>Kosmik Layouts</h2></div>
+        <p class="tagline" data-i18n="layouts.tagline">Your OBS scene rearranges itself for each game you play.</p>
+        <ul class="points">
+          <li data-i18n="layouts.p1"><strong>One live scene.</strong> Open a game and your camera, chat and alerts slide to where you placed them for it. Close it and you're back to "just chatting".</li>
+          <li data-i18n="layouts.p2"><strong>Captures follow the game:</strong> Game Capture or Window Capture turns on and points at the right game.</li>
+          <li data-i18n="layouts.p3"><strong>Arrange things in OBS, as usual.</strong> The app remembers each arrangement as a layout.</li>
+          <li data-i18n="layouts.p4"><strong>Safe:</strong> it never creates, deletes or renames anything in OBS.</li>
+        </ul>
+        <div class="get" data-repo="kosmik-layouts">
+          <a class="btn primary dl" href="https://github.com/kosmik-code/kosmik-layouts/releases/latest"><span data-i18n="dl">Download for Windows</span><small class="dl-meta"></small></a>
+          <a class="btn" href="https://github.com/kosmik-code/kosmik-layouts#set-it-up" data-i18n="guide">Setup guide</a>
+        </div>
+        <p class="needs" data-i18n="layouts.needs">Needs Windows 10 or 11 and OBS 28 or newer.</p>
+      </div>
+      <figure class="shot"><img src="img/layouts.png" alt="The Kosmik Layouts control page: a layout per game, with what's on stream now" width="1440" height="1000" loading="lazy"></figure>
+    </section>
+
+    <!-- ===================================================== Stagehand -->
+    <section class="app wrap" id="stagehand">
+      <div class="app-text">
+        <div class="app-name"><img src="img/stagehand.svg" alt="" width="44" height="44"><h2>Kosmik Stagehand</h2></div>
+        <p class="tagline" data-i18n="stagehand.tagline">Your stream software, started for you when OBS opens.</p>
+        <ul class="points">
+          <li data-i18n="stagehand.p1"><strong>In order:</strong> Streamer.bot, Speaker.bot, StreamLinkr and anything you add, each one when the previous one is ready.</li>
+          <li data-i18n="stagehand.p2"><strong>A status board</strong> that shows what's running and what went wrong, with Start, Restart and Close.</li>
+          <li data-i18n="stagehand.p3"><strong>A pre-flight check</strong> before you go live: OBS, its WebSocket server, Discord, disk space, internet.</li>
+          <li data-i18n="stagehand.p4"><strong>Profiles and Stream Deck buttons</strong> for streaming, recording only or testing.</li>
+        </ul>
+        <div class="get" data-repo="kosmik-stagehand">
+          <a class="btn primary dl" href="https://github.com/kosmik-code/kosmik-stagehand/releases/latest"><span data-i18n="dl">Download for Windows</span><small class="dl-meta"></small></a>
+          <a class="btn" href="https://github.com/kosmik-code/kosmik-stagehand#set-it-up" data-i18n="guide">Setup guide</a>
+        </div>
+        <p class="needs" data-i18n="stagehand.needs">Needs Windows 10 or 11. Works with any OBS version.</p>
+      </div>
+      <figure class="shot"><img src="img/stagehand.png" alt="The Kosmik Stagehand status board: four programs running, with Restart and Close buttons" width="1280" height="528" loading="lazy"></figure>
+    </section>
+
+    <!-- ===================================================== Together -->
+    <section class="together wrap">
+      <h2 data-i18n="together.title">Better together</h2>
+      <div class="cards">
+        <div class="card">
+          <h3 data-i18n="together.c1.t">Voice moves with your layouts</h3>
+          <p data-i18n="together.c1.p">Set the Kosmik Voice overlay to <em>Free box</em> and each Kosmik Layouts layout can put it somewhere else.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="together.c2.t">Stagehand starts the other two</h3>
+          <p data-i18n="together.c2.p">Both are built-in presets that find the installed app by themselves, with an <em>Open page</em> button on the status board.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="together.c3.t">One look, two languages</h3>
+          <p data-i18n="together.c3.p">The same control page style (Studio, Daylight, Pixel) in Spanish or English, and hotkeys that don't clash.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== Install note -->
+    <section class="install wrap">
+      <h2 data-i18n="install.title">Installing</h2>
+      <ol>
+        <li data-i18n="install.s1">Download the installer and run it. No admin rights needed.</li>
+        <li data-i18n="install.s2">Windows may say <em>"Windows protected your PC"</em> because the installer isn't signed yet. Press <strong>More info → Run anyway</strong>.</li>
+        <li data-i18n="install.s3">The app's page opens in your browser and the app waits in the tray, next to the clock. It starts with Windows and offers updates by itself.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <p data-i18n="foot.made">Made by Kosmik, a streamer who likes building stuff. Free and open source under the MIT license.</p>
+      <p class="foot-links"><a href="https://github.com/kosmik-code">GitHub</a><span aria-hidden="true">·</span><span class="built">Rust · Tauri · OBS WebSocket</span></p>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
