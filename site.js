@@ -54,7 +54,7 @@ const ES = {
   "faq.q1": "Windows dice que «protegió su PC». ¿Es seguro?",
   "faq.a1": "Los instaladores todavía no están firmados, así que SmartScreen no los reconoce y muestra ese aviso. Tocá <strong>Más información → Ejecutar de todas formas</strong>. Si preferís revisar antes: cada instalador lo arma GitHub Actions directo desde el código público, y el registro de cada build está en la pestaña <em>Actions</em> del repo.",
   "faq.q2": "¿Cuál es la trampa?",
-  "faq.a2": "Ninguna. Sin cuentas, sin publicidad, sin suscripción, sin telemetría. El código tiene licencia MIT: lo podés leer, cambiar o compilar vos.",
+  "faq.a2": "Ninguna. Sin cuentas, sin publicidad, sin suscripción, sin telemetría. El código tiene licencia MIT: lo podés leer, cambiar o compilar vos. Si te gustan y querés aportar algo, hay un <a href='https://ko-fi.com/kosmikgg'>Ko-fi</a>, pero no hay nada bloqueado detrás de eso.",
   "faq.q3": "¿Sale algo de mi PC?",
   "faq.a3": "Solo la búsqueda de actualizaciones: cada unas horas cada app descarga un <code>latest.json</code> chiquito de su release en GitHub, y lo podés apagar. Las páginas se sirven desde <code>127.0.0.1</code> y rechazan a otros sitios web. Voice habla con la app de Discord de tu PC; Layouts y Stagehand hablan con OBS en tu PC.",
   "faq.q4": "¿Por qué tengo que crear una app de Discord para Voice?",
@@ -67,6 +67,7 @@ const ES = {
   "faq.a7": "Abrí un issue en la página de GitHub de esa app y contá qué pasó. Cada app guarda un registro de su última ejecución en <code>%APPDATA%\\Kosmik &lt;nombre de la app&gt;</code>, que ayuda un montón.",
 
   "foot.made": "Hecho por Kosmik. Licencia MIT.",
+  "foot.kofi": "Apoyar en Ko-fi",
   "foot.site": "Código de esta página",
 };
 
