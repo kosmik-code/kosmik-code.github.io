@@ -1,71 +1,85 @@
-// Kosmik tools site: Spanish / English, and download buttons that point straight at the newest installer.
+// Kosmik Suite site: Spanish / English, and download buttons that point straight at the newest installer.
 
 const ES = {
-  "nav.faq": "Preguntas",
-  "intro.title": "Herramientas gratis que se encargan de las tareas de OBS alrededor de un stream.",
-  "intro.lede": "Tres apps chiquitas para Windows que esperan en la bandeja: una muestra tu llamada de Discord en el stream, otra reacomoda tu escena para cada juego, y otra abre tus programas de stream. Gratis, de código abierto, y todo corre en tu propia PC.",
-  "voice.short": "Quién habla en tu llamada de Discord, en el stream",
-  "layouts.short": "Acomoda tus fuentes de OBS para cada juego",
-  "stagehand.short": "Abre tus programas de stream cuando abrís OBS",
-  "dl": "Descargar para Windows",
-  "guide": "Cómo configurarla",
-  "src": "Código fuente",
-
-  "voice.tagline": "Muestra quién habla en tu llamada de Discord, directo en tu stream, con el estilo que elijas.",
-  "voice.p1t": "Tus imágenes, o los avatares de Discord",
-  "voice.p1": "Una imagen distinta para hablando, en silencio, muteado y ensordecido, así que también sirve para PNGtubers.",
-  "voice.p2t": "Plantillas que podés ajustar",
-  "voice.p2": "Una fila abajo, una columna al costado, una grilla de squad, globos de diálogo o solo quien habla, en cinco estilos.",
-  "voice.p3t": "A OBS con un botón",
-  "voice.p3": "<em>Agregar a OBS</em> crea la fuente de navegador en tu escena con el tamaño justo.",
-  "voice.p4t": "Ningún bot en tu llamada",
-  "voice.p4": "Lee tu canal de voz a través de tu propia app de Discord, en tu PC.",
-  "voice.needs": "Windows 10 u 11, Discord de escritorio y OBS.",
-  "voice.cap": "El editor, con la vista previa simulando una llamada.",
-
-  "layouts.tagline": "Una sola escena que se reacomoda para cada juego, en vez de una copia por juego para mantener al día.",
-  "layouts.p1t": "Una sola escena en vivo",
-  "layouts.p1": "Abrís un juego y tu cámara, chat y alertas se deslizan a donde las pusiste para ese juego. Lo cerrás y volvés a tu layout de charla.",
+  "stream.p1t": "Leé y respondé en un solo lugar",
+  "stream.p1": "Respondé en una plataforma o escribí en todas. <em>Para responder</em> junta los mensajes que te esperan.",
+  "stream.p2t": "Título y categoría de una",
+  "stream.p2": "Guardá un preset por juego y actualizá las tres plataformas con un botón. Antes ves qué va a cambiar.",
+  "stream.p3t": "Seguidores, subs, raids y propinas",
+  "stream.p3": "Quedan en su propia lista hasta que les agradeciste a todos.",
+  "stream.p4t": "Herramientas para el vivo",
+  "stream.p4": "Una encuesta en el chat, una cuenta regresiva, contadores y <em>Momento</em>, que guarda la hora y un marcador de Twitch. Puede tener su propio atajo de teclado.",
+  "stream.needs": "Funciona a través de Streamer.bot, que es gratis. También puede ir en OBS como panel.",
+  "stream.tagline": "Un solo chat para Twitch, Kick y YouTube, con el título y la categoría de los tres al lado.",
+  "styles.cap": "Los mismos tres overlays en los nueve estilos. Los cambios del editor se ven en OBS al instante.",
+  "overlays.p1t": "Qué trae",
+  "overlays.p1": "Chat, mensaje destacado, encuestas, alertas, metas, últimos nombres, qué está sonando, cuenta regresiva, pantallas de inicio y pausa, créditos, marco de cámara y más.",
+  "overlays.p2t": "Nueve estilos, y después tu toque",
+  "overlays.p2": "Colores, letra, opacidad, esquinas y animación, para todos o solo para uno.",
+  "overlays.p3t": "Un idioma para cada uno",
+  "overlays.p3": "Español, inglés o los dos, y lo elegís en cada overlay.",
+  "overlays.p4t": "A OBS con un botón",
+  "overlays.p4": "<em>Agregar a OBS</em> crea las fuentes en la escena que elijas. Vos solo las acomodás.",
+  "overlays.tagline": "Dieciocho overlays que combinan entre sí.",
+  "layouts.cap": "Se acaba de abrir Minecraft, así que su layout está en pantalla.",
+  "layouts.p1t": "Abrís un juego y se acomoda",
+  "layouts.p1": "Tu cámara, chat y alertas se deslizan a donde las pusiste para ese juego. Lo cerrás y volvés a tu layout de charla.",
   "layouts.p2t": "La captura sigue al juego",
   "layouts.p2": "La captura de juego o de ventana se prende y apunta al juego correcto.",
   "layouts.p3t": "Seguís acomodando todo en OBS",
   "layouts.p3": "Ubicás todo como siempre y tocás <em>Guardar desde OBS</em>. No hay otro editor que aprender.",
-  "layouts.p4t": "No toca tu colección de escenas",
-  "layouts.p4": "Mueve fuentes y cambia a qué apuntan. Nunca crea, borra ni renombra nada.",
-  "layouts.needs": "Windows 10 u 11, y OBS 28 o más nuevo.",
-  "layouts.cap": "Se acaba de abrir Elden Ring, así que su layout está en pantalla.",
-
-  "stagehand.tagline": "Abre OBS y todo lo demás que necesita tu stream, en orden, para que no se te olvide nada.",
-  "stagehand.p1t": "En orden",
-  "stagehand.p1": "Cada programa arranca cuando el anterior está listo. Los que ya están abiertos los deja tranquilos.",
-  "stagehand.p2t": "Un tablero de estado",
-  "stagehand.p2": "Qué está corriendo, hace cuánto y qué falló, con Iniciar, Reiniciar y Cerrar.",
-  "stagehand.p3t": "Un chequeo previo",
-  "stagehand.p3": "OBS, su servidor WebSocket, Discord, espacio en disco e internet, antes de salir en vivo.",
-  "stagehand.p4t": "Perfiles y botones de Stream Deck",
-  "stagehand.p4": "Un grupo para stream, otro para solo grabar, y cambiás con un botón.",
-  "stagehand.needs": "Windows 10 u 11. Cualquier versión de OBS.",
-  "stagehand.cap": "Se abrió OBS; todo lo del perfil Stream está arriba.",
-
-  "together.title": "Se conocen entre sí",
-  "together.p": "No necesitás las tres, pero encajan. Poné el overlay de Voice en <em>Caja libre</em> y cada layout de Layouts lo puede ubicar en otro lado. Stagehand trae a las dos como presets y las puede abrir cuando abrís OBS. Comparten el mismo estilo (Studio, Daylight o Pixel) y los dos idiomas, usan puertos distintos (7429, 7430, 7431) y sus atajos por defecto no se pisan.",
-
+  "layouts.tagline": "Una sola escena que se reacomoda para cada juego, en vez de una copia por juego para mantener al día.",
+  "voice.cap": "El editor, con la vista previa simulando una llamada.",
+  "voice.p1t": "Tus imágenes, o los avatares de Discord",
+  "voice.p1": "Una imagen distinta para hablando, en silencio, muteado y ensordecido, así que también sirve para PNGtubers.",
+  "voice.p2t": "Plantillas que podés ajustar",
+  "voice.p2": "Una fila abajo, una columna al costado, una grilla de squad, globos de diálogo o solo quien habla.",
+  "voice.p3t": "Ningún bot en tu llamada",
+  "voice.p3": "Lee tu canal de voz a través de tu propia app de Discord, en tu PC.",
+  "voice.needs": "Necesita Discord de escritorio.",
+  "voice.tagline": "Muestra quién habla en tu llamada de Discord, directo en tu stream.",
+  "programs.cap": "46 minutos en vivo y todo lo del perfil Stream está abierto.",
+  "programs.p1t": "En orden",
+  "programs.p1": "Cada programa arranca cuando el anterior está listo. Los que ya están abiertos los deja tranquilos.",
+  "programs.p2t": "Un chequeo previo",
+  "programs.p2": "OBS, Discord, espacio en disco, internet y tus programas, antes de salir en vivo.",
+  "programs.p3t": "Salud del stream",
+  "programs.p3": "La escena al aire, el bitrate, los cuadros perdidos y qué capturas y overlays están activos.",
+  "programs.name": "Programas",
+  "programs.tagline": "Abre todo lo que necesita tu stream cuando abrís OBS, y lo vigila mientras estás en vivo.",
+  "faq.q1": "¿Manda mi stream a varias plataformas?",
+  "faq.a1": "No. Seguí mandando el video como hasta ahora, con un plugin de OBS o un servicio de restream. Kosmik Suite se ocupa de todo lo demás: chat, títulos, overlays, escenas y programas.",
+  "faq.q2": "Ya uso Kosmik Voice, Layouts o Stagehand. ¿Qué pasa con ellas?",
+  "faq.a2": "La suite las reemplaza. La primera vez que la abrís encuentra su configuración y te ofrece <em>Traer todo acá</em>. Cierra las apps viejas, copia su configuración y deja las carpetas viejas como están. Tus fuentes y paneles de OBS siguen con las mismas direcciones. Las apps separadas siguen en GitHub: <a href=\"https://github.com/kosmik-code/kosmik-voice\">Voice</a>, <a href=\"https://github.com/kosmik-code/kosmik-layouts\">Layouts</a>, <a href=\"https://github.com/kosmik-code/kosmik-stagehand\">Stagehand</a>.",
+  "faq.q3": "¿Necesito todo?",
+  "faq.a3": "No. Apagá en <em>Ajustes</em> las secciones que no uses. Su configuración queda guardada por si las querés después.",
+  "faq.q4": "Windows dice que «protegió su PC». ¿Es seguro?",
+  "faq.a4": "El instalador todavía no está firmado, así que SmartScreen no lo reconoce y muestra ese aviso. Tocá <strong>Más información → Ejecutar de todas formas</strong>. Si preferís revisar antes: el instalador lo arma GitHub Actions directo desde el código público, y el registro de cada build está en la pestaña <em>Actions</em> del repo.",
+  "faq.q5": "¿Cuál es la trampa?",
+  "faq.a5": "Ninguna. Sin cuenta de Kosmik, sin publicidad, sin suscripción, sin telemetría. El código tiene licencia MIT: lo podés leer, cambiar o compilar vos. Si te gusta y querés aportar algo, hay un <a href=\"https://ko-fi.com/kosmikgg\">Ko-fi</a>, pero no hay nada bloqueado detrás de eso.",
+  "faq.q6": "¿Sale algo de mi PC?",
+  "faq.a6": "Solo lo que necesita cada función. Tus mensajes y cambios de título salen por tu propio Streamer.bot. Los emotes y avatares se cargan de sus sitios, Voice inicia sesión en Discord, el chequeo previo prueba tu internet y la app busca versiones nuevas en GitHub. Tu configuración queda en tu PC, y las páginas solo les responden a programas de tu PC.",
+  "faq.q7": "¿Por qué tengo que crear una app de Discord para Voice?",
+  "faq.a7": "Discord solo deja que el dueño de una app lea su canal de voz de forma local; StreamKit se salva porque es de Discord. Crear la tuya lleva unos minutos, es gratis y nadie más la ve. El editor te guía paso a paso.",
+  "faq.q8": "¿Mac o Linux?",
+  "faq.a8": "Por ahora no. Depende de Windows para cosas como ver qué juego está abierto y arrancar con la PC.",
+  "faq.q9": "Algo se rompió, o tengo una idea.",
+  "faq.a9": "<a href=\"https://github.com/kosmik-code/kosmik-suite/issues\">Abrí un issue</a> y contá qué pasó. El registro en <code>%APPDATA%\\Kosmik Suite\\kosmik-suite.log</code> ayuda un montón; leelo antes de compartirlo, por si muestra algo privado.",
+  "stream.short": "Un chat, título y categoría para Twitch, Kick y YouTube, más 18 overlays",
+  "layouts.short": "Acomoda tus fuentes de OBS para cada juego",
+  "voice.short": "Quién habla en tu llamada de Discord, en el stream",
+  "programs.short": "Abre tus programas de stream cuando abrís OBS",
+  "nav.faq": "Preguntas",
+  "intro.title": "Todo tu stream en una sola ventana.",
+  "intro.lede": "Kosmik Suite junta el chat de Twitch, Kick y YouTube, cambia el título en los tres y se ocupa de tus overlays, tus layouts de OBS, tu llamada de Discord y tus programas de stream. Gratis, de código abierto, para Windows.",
+  "dl": "Descargar para Windows",
+  "guide": "Cómo configurarla",
+  "src": "Código fuente",
+  "intro.needs": "Windows 10 u 11, y OBS 28 o más nuevo. En español e inglés.",
+  "live.cap": "Tres chats en una sola lista, con el título, la actividad y las herramientas al lado. Cada panel se puede mover, agrandar u ocultar.",
+  "together.title": "Uno solo de cada cosa",
+  "together.p": "Un ícono en la bandeja, una conexión con OBS, una lista de atajos, una actualización. Si una sección falla, arranca de nuevo sola y las demás siguen. Las actualizaciones esperan a que toques el botón, y se bloquean mientras OBS diga que estás en vivo o grabando.",
   "faq.title": "Lo que suelen preguntar",
-  "faq.q1": "Windows dice que «protegió su PC». ¿Es seguro?",
-  "faq.a1": "Los instaladores todavía no están firmados, así que SmartScreen no los reconoce y muestra ese aviso. Tocá <strong>Más información → Ejecutar de todas formas</strong>. Si preferís revisar antes: cada instalador lo arma GitHub Actions directo desde el código público, y el registro de cada build está en la pestaña <em>Actions</em> del repo.",
-  "faq.q2": "¿Cuál es la trampa?",
-  "faq.a2": "Ninguna. Sin cuentas, sin publicidad, sin suscripción, sin telemetría. El código tiene licencia MIT: lo podés leer, cambiar o compilar vos. Si te gustan y querés aportar algo, hay un <a href='https://ko-fi.com/kosmikgg'>Ko-fi</a>, pero no hay nada bloqueado detrás de eso.",
-  "faq.q3": "¿Sale algo de mi PC?",
-  "faq.a3": "Solo la búsqueda de actualizaciones: cada unas horas cada app descarga un <code>latest.json</code> chiquito de su release en GitHub, y lo podés apagar. Las páginas se sirven desde <code>127.0.0.1</code> y rechazan a otros sitios web. Voice habla con la app de Discord de tu PC; Layouts y Stagehand hablan con OBS en tu PC.",
-  "faq.q4": "¿Por qué tengo que crear una app de Discord para Voice?",
-  "faq.a4": "Discord solo deja que el dueño de una app lea su canal de voz de forma local; StreamKit se salva porque es de Discord. Crear la tuya lleva unos cinco minutos, es gratis y nadie más la ve. El editor te guía paso a paso.",
-  "faq.q5": "¿Por qué una página en el navegador y no una ventana?",
-  "faq.a5": "Para que no quede nada pesado cargado mientras streameás. Esperando en la bandeja, cada app usa unos pocos MB de memoria; la página solo corre mientras la tenés abierta.",
-  "faq.q6": "¿Mac o Linux?",
-  "faq.a6": "Por ahora no. Dependen de Windows para cosas como ver qué juego o programa está abierto y arrancar con la PC.",
-  "faq.q7": "Algo se rompió, o tengo una idea.",
-  "faq.a7": "Abrí un issue en la página de GitHub de esa app y contá qué pasó. Cada app guarda un registro de su última ejecución en <code>%APPDATA%\\Kosmik &lt;nombre de la app&gt;</code>, que ayuda un montón.",
-
   "foot.made": "Hecho por Kosmik. Licencia MIT.",
   "foot.kofi": "Apoyar en Ko-fi",
   "foot.site": "Código de esta página",
@@ -73,7 +87,6 @@ const ES = {
 
 const EN = {};
 for (const el of document.querySelectorAll("[data-i18n]")) EN[el.dataset.i18n] = el.innerHTML;
-const TITLE = document.title;
 
 function store(key, value) {
   try {
@@ -92,7 +105,6 @@ function setLanguage(lang) {
   const button = document.getElementById("lang");
   button.textContent = lang === "es" ? "EN" : "ES";
   button.setAttribute("aria-label", lang === "es" ? "English" : "Español");
-  document.title = lang === "es" ? "Herramientas Kosmik" : TITLE;
   showReleases();
 }
 
@@ -111,12 +123,11 @@ const releases = {};
 function showReleases() {
   for (const [repo, r] of Object.entries(releases)) {
     const date = new Date(r.date).toLocaleDateString(lang, { day: "numeric", month: "short", year: "numeric" });
-    for (const v of document.querySelectorAll(`[data-ver="${repo}"]`)) v.textContent = `v${r.version}`;
-    const link = document.querySelector(`.get[data-repo="${repo}"] .dl`);
-    if (!link) continue;
-    link.href = r.url;
     const mb = (r.size / 1048576).toLocaleString(lang, { maximumFractionDigits: 1 });
-    link.querySelector(".dl-meta").textContent = `v${r.version} · ${mb} MB · ${date}`;
+    for (const link of document.querySelectorAll(`.get[data-repo="${repo}"] .dl`)) {
+      link.href = r.url;
+      link.querySelector(".dl-meta").textContent = `v${r.version} · ${mb} MB · ${date}`;
+    }
   }
 }
 
@@ -136,4 +147,4 @@ async function loadRelease(repo) {
 }
 
 setLanguage(lang);
-for (const box of document.querySelectorAll(".get[data-repo]")) loadRelease(box.dataset.repo).catch(() => {});
+for (const repo of new Set([...document.querySelectorAll(".get[data-repo]")].map((box) => box.dataset.repo))) loadRelease(repo).catch(() => {});

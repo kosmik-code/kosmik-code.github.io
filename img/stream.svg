@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Kosmik Control: three channels on one mixing desk. The middle fader is lit. -->
+  <rect x="32" y="32" width="960" height="960" rx="220" fill="#1b1b23"/>
+  <g stroke-linecap="round" stroke-width="64">
+    <path d="M286 236v552M512 236v552M738 236v552" stroke="#43434f"/>
+    <path d="M286 620v168M512 420v368M738 540v248" stroke="#5ec8b3"/>
+  </g>
+  <g>
+    <rect x="196" y="552" width="180" height="116" rx="40" fill="#ecebf2"/>
+    <rect x="422" y="352" width="180" height="116" rx="40" fill="#f3b562"/>
+    <rect x="648" y="472" width="180" height="116" rx="40" fill="#ecebf2"/>
+  </g>
+</svg>

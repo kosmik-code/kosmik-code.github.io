@@ -3,22 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kosmik tools</title>
-  <meta name="description" content="Free, open-source Windows tools for streamers: a Discord voice overlay for OBS, per-game OBS layouts, and a launcher that starts your stream software when OBS opens.">
-  <meta property="og:title" content="Kosmik tools">
-  <meta property="og:description" content="Free, open-source Windows tools for streamers. They run on your PC: no accounts, no cloud.">
-  <meta property="og:image" content="https://kosmik-code.github.io/img/voice.png">
+  <title>Kosmik Suite</title>
+  <meta name="description" content="Free, open-source Windows app for streamers: one chat for Twitch, Kick and YouTube, titles for all three, OBS overlays, per-game layouts, a Discord voice overlay and a launcher for your stream programs.">
+  <meta property="og:title" content="Kosmik Suite">
+  <meta property="og:description" content="Free, open-source Windows app for streamers: one chat for Twitch, Kick and YouTube, titles for all three, OBS overlays, per-game layouts, a Discord voice overlay and a launcher for your stream programs.">
+  <meta property="og:image" content="https://kosmik-code.github.io/img/live.png">
   <link rel="icon" href="img/kosmik.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="top">
     <div class="wrap top-row">
-      <a class="brand" href="#top"><img src="img/kosmik.svg" alt="" width="24" height="24">Kosmik</a>
+      <a class="brand" href="#top"><img src="img/kosmik.svg" alt="" width="24" height="24">Kosmik Suite</a>
       <nav class="top-nav" aria-label="Sections">
-        <a href="#voice">Voice</a>
+        <a href="#stream">Stream</a>
+        <a href="#overlays">Overlays</a>
         <a href="#layouts">Layouts</a>
-        <a href="#stagehand">Stagehand</a>
+        <a href="#voice">Voice</a>
+        <a href="#programs" data-i18n="programs.name">Programs</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
       </nav>
       <button class="lang" type="button" id="lang" aria-label="Español">ES</button>
@@ -27,143 +29,207 @@
 
   <main id="top">
     <section class="intro wrap">
-      <h1 data-i18n="intro.title">Free tools that take care of the OBS chores around a stream.</h1>
-      <p class="lede" data-i18n="intro.lede">Three small Windows apps that wait in the tray: one shows your Discord call on stream, one rearranges your scene for each game, one opens your stream programs. Free, open source, and everything runs on your own PC.</p>
+      <h1 data-i18n="intro.title">Your whole stream in one window.</h1>
+      <p class="lede" data-i18n="intro.lede">Kosmik Suite reads Twitch, Kick and YouTube chat together, changes the title on all three, and looks after your overlays, OBS layouts, Discord call and stream programs. Free, open source, for Windows.</p>
+      <div class="get" data-repo="kosmik-suite">
+          <a class="btn primary dl" href="https://github.com/kosmik-code/kosmik-suite/releases/latest"><span data-i18n="dl">Download for Windows</span><small class="dl-meta"></small></a>
+          <a class="btn" href="https://github.com/kosmik-code/kosmik-suite#first-setup" data-i18n="guide">Setup guide</a>
+          <a class="src" href="https://github.com/kosmik-code/kosmik-suite" data-i18n="src">Source code</a>
+        </div>
+      <p class="needs" data-i18n="intro.needs">Windows 10 or 11, and OBS 28 or newer. In English and Spanish.</p>
+      <figure class="shot"><a href="img/live.png"><img src="img/live.png" alt="The Stream section: one chat with messages from three platforms, the title and category beside it, and recent activity on the right" width="2160" height="1290"></a><figcaption data-i18n="live.cap">Three chats in one list, with the title, the activity and the tools beside it. Every panel can be moved, resized or hidden.</figcaption></figure>
 
       <ol class="rundown">
-        <li><a href="#voice">
-          <img src="img/voice.svg" alt="" width="40" height="40">
-          <strong>Kosmik Voice</strong>
-          <span class="what" data-i18n="voice.short">Who's talking in your Discord call, on stream</span>
-          <span class="ver" data-ver="kosmik-voice"></span>
+        <li><a href="#stream">
+          <img src="img/stream.svg" alt="" width="40" height="40">
+          <strong>Stream</strong>
+          <span class="what" data-i18n="stream.short">One chat, title and category for Twitch, Kick and YouTube, plus 18 overlays</span>
         </a></li>
         <li><a href="#layouts">
           <img src="img/layouts.svg" alt="" width="40" height="40">
-          <strong>Kosmik Layouts</strong>
+          <strong>Layouts</strong>
           <span class="what" data-i18n="layouts.short">Moves your OBS sources around for each game</span>
-          <span class="ver" data-ver="kosmik-layouts"></span>
         </a></li>
-        <li><a href="#stagehand">
+        <li><a href="#voice">
+          <img src="img/voice.svg" alt="" width="40" height="40">
+          <strong>Voice</strong>
+          <span class="what" data-i18n="voice.short">Who’s talking in your Discord call, on stream</span>
+        </a></li>
+        <li><a href="#programs">
           <img src="img/stagehand.svg" alt="" width="40" height="40">
-          <strong>Kosmik Stagehand</strong>
-          <span class="what" data-i18n="stagehand.short">Opens your stream programs when OBS opens</span>
-          <span class="ver" data-ver="kosmik-stagehand"></span>
+          <strong data-i18n="programs.name">Programs</strong>
+          <span class="what" data-i18n="programs.short">Opens your stream programs when OBS opens</span>
         </a></li>
       </ol>
     </section>
 
-    <!-- ===================================================== Voice -->
-    <section class="app wrap" id="voice">
+    <section class="app wrap" id="stream">
       <div class="app-text">
-        <div class="app-name"><img src="img/voice.svg" alt="" width="40" height="40"><h2>Kosmik Voice</h2></div>
-        <p class="tagline" data-i18n="voice.tagline">Shows who's talking in your Discord call, right on your stream, with the look you choose.</p>
+        <div class="app-name"><img src="img/stream.svg" alt="" width="40" height="40"><h2>Stream</h2></div>
+        <p class="tagline" data-i18n="stream.tagline">One chat for Twitch, Kick and YouTube, with the title and category of all three beside it.</p>
         <dl class="points">
-          <dt data-i18n="voice.p1t">Your pictures, or Discord avatars</dt>
-          <dd data-i18n="voice.p1">A different image for talking, idle, muted and deafened, so PNGtuber setups work too.</dd>
-          <dt data-i18n="voice.p2t">Templates you can tweak</dt>
-          <dd data-i18n="voice.p2">A row at the bottom, a side column, a squad grid, speech bubbles or only whoever's talking, in five styles.</dd>
-          <dt data-i18n="voice.p3t">Into OBS with one button</dt>
-          <dd data-i18n="voice.p3"><em>Add it to OBS</em> creates the browser source in your scene at the right size.</dd>
-          <dt data-i18n="voice.p4t">No bot in your call</dt>
-          <dd data-i18n="voice.p4">It reads your voice channel through your own Discord app, on your PC.</dd>
+          <div>
+            <dt data-i18n="stream.p1t">Read and answer in one place</dt>
+            <dd data-i18n="stream.p1">Reply to one platform or write to all of them. <em>To answer</em> collects the messages still waiting for you.</dd>
+          </div>
+          <div>
+            <dt data-i18n="stream.p2t">Title and category at once</dt>
+            <dd data-i18n="stream.p2">Save a preset per game and update the three platforms with one button. You see what will change first.</dd>
+          </div>
+          <div>
+            <dt data-i18n="stream.p3t">Follows, subs, raids and tips</dt>
+            <dd data-i18n="stream.p3">They stay in their own list until you’ve thanked everyone.</dd>
+          </div>
+          <div>
+            <dt data-i18n="stream.p4t">Tools for the show</dt>
+            <dd data-i18n="stream.p4">A chat poll, a countdown, counters, and <em>Moment</em>, which saves the time and a Twitch marker. It can have its own hotkey.</dd>
+          </div>
         </dl>
-        <div class="get" data-repo="kosmik-voice">
-          <a class="btn primary dl" href="https://github.com/kosmik-code/kosmik-voice/releases/latest"><span data-i18n="dl">Download for Windows</span><small class="dl-meta"></small></a>
-          <a class="btn" href="https://github.com/kosmik-code/kosmik-voice#set-it-up" data-i18n="guide">Setup guide</a>
-          <a class="src" href="https://github.com/kosmik-code/kosmik-voice" data-i18n="src">Source code</a>
-        </div>
-        <p class="needs" data-i18n="voice.needs">Windows 10 or 11, the Discord desktop app, and OBS.</p>
+        <p class="needs" data-i18n="stream.needs">Works through Streamer.bot, which is free. It can also live in OBS as a dock.</p>
       </div>
-      <figure class="shot"><img src="img/voice.png" alt="The Kosmik Voice editor: presets on the left and a live preview of the overlay on the right" width="1440" height="900" loading="lazy"><figcaption data-i18n="voice.cap">The editor, with the preview faking a call.</figcaption></figure>
     </section>
 
-    <!-- ===================================================== Layouts -->
-    <section class="app wrap flip" id="layouts">
+    <section class="app wrap" id="overlays">
       <div class="app-text">
-        <div class="app-name"><img src="img/layouts.svg" alt="" width="40" height="40"><h2>Kosmik Layouts</h2></div>
+        <div class="app-name"><img src="img/stream.svg" alt="" width="40" height="40"><h2>Overlays</h2></div>
+        <p class="tagline" data-i18n="overlays.tagline">Eighteen overlays that look like they belong together.</p>
+        <dl class="points">
+          <div>
+            <dt data-i18n="overlays.p1t">What’s in the box</dt>
+            <dd data-i18n="overlays.p1">Chat, featured message, polls, alerts, goals, latest names, now playing, countdown, starting and break screens, credits, camera frame and more.</dd>
+          </div>
+          <div>
+            <dt data-i18n="overlays.p2t">Nine styles, then your own touch</dt>
+            <dd data-i18n="overlays.p2">Colors, font, opacity, corners and animation, for all of them or only one.</dd>
+          </div>
+          <div>
+            <dt data-i18n="overlays.p3t">A language for each one</dt>
+            <dd data-i18n="overlays.p3">English, Spanish or both, chosen per overlay.</dd>
+          </div>
+          <div>
+            <dt data-i18n="overlays.p4t">Into OBS with one button</dt>
+            <dd data-i18n="overlays.p4"><em>Add to OBS</em> creates the sources in the scene you pick. You only move them into place.</dd>
+          </div>
+        </dl>
+      </div>
+      <figure class="shot"><a href="img/styles.png"><img src="img/styles.png" alt="An alert, a now playing card and a follower goal in each of the nine styles" width="2257" height="808" loading="lazy"></a><figcaption data-i18n="styles.cap">The same three overlays in the nine styles. Changes in the editor show in OBS right away.</figcaption></figure>
+    </section>
+
+    <section class="app wrap" id="layouts">
+      <div class="app-text">
+        <div class="app-name"><img src="img/layouts.svg" alt="" width="40" height="40"><h2>Layouts</h2></div>
         <p class="tagline" data-i18n="layouts.tagline">One scene that rearranges itself for each game, instead of a copy per game to keep in sync.</p>
         <dl class="points">
-          <dt data-i18n="layouts.p1t">One live scene</dt>
-          <dd data-i18n="layouts.p1">Open a game and your camera, chat and alerts slide to where you put them for it. Close it and you're back to your just-chatting layout.</dd>
-          <dt data-i18n="layouts.p2t">The capture follows the game</dt>
-          <dd data-i18n="layouts.p2">Game Capture or Window Capture switches on and points at the right game.</dd>
-          <dt data-i18n="layouts.p3t">You still arrange things in OBS</dt>
-          <dd data-i18n="layouts.p3">Place everything as usual and press <em>Save from OBS</em>. No second editor to learn.</dd>
-          <dt data-i18n="layouts.p4t">Hands off your scene collection</dt>
-          <dd data-i18n="layouts.p4">It moves and re-points sources. It never creates, deletes or renames anything.</dd>
+          <div>
+            <dt data-i18n="layouts.p1t">Open a game and it moves</dt>
+            <dd data-i18n="layouts.p1">Your camera, chat and alerts slide to where you put them for that game. Close it and you’re back to your just-chatting layout.</dd>
+          </div>
+          <div>
+            <dt data-i18n="layouts.p2t">The capture follows the game</dt>
+            <dd data-i18n="layouts.p2">Game Capture or Window Capture switches on and points at the right game.</dd>
+          </div>
+          <div>
+            <dt data-i18n="layouts.p3t">You still arrange things in OBS</dt>
+            <dd data-i18n="layouts.p3">Place everything as usual and press <em>Save from OBS</em>. No second editor to learn.</dd>
+          </div>
         </dl>
-        <div class="get" data-repo="kosmik-layouts">
-          <a class="btn primary dl" href="https://github.com/kosmik-code/kosmik-layouts/releases/latest"><span data-i18n="dl">Download for Windows</span><small class="dl-meta"></small></a>
-          <a class="btn" href="https://github.com/kosmik-code/kosmik-layouts#set-it-up" data-i18n="guide">Setup guide</a>
-          <a class="src" href="https://github.com/kosmik-code/kosmik-layouts" data-i18n="src">Source code</a>
-        </div>
-        <p class="needs" data-i18n="layouts.needs">Windows 10 or 11, and OBS 28 or newer.</p>
       </div>
-      <figure class="shot"><img src="img/layouts.png" alt="The Kosmik Layouts control page: a layout per game, with what's on stream now" width="1440" height="1000" loading="lazy"><figcaption data-i18n="layouts.cap">Elden Ring just opened, so its layout is on screen.</figcaption></figure>
+      <figure class="shot"><a href="img/layouts.png"><img src="img/layouts.png" alt="Layouts: a layout per game, with the scene on stream at the right" width="2160" height="1290" loading="lazy"></a><figcaption data-i18n="layouts.cap">Minecraft just opened, so its layout is on screen.</figcaption></figure>
     </section>
 
-    <!-- ===================================================== Stagehand -->
-    <section class="app wrap" id="stagehand">
+    <section class="app wrap flip" id="voice">
       <div class="app-text">
-        <div class="app-name"><img src="img/stagehand.svg" alt="" width="40" height="40"><h2>Kosmik Stagehand</h2></div>
-        <p class="tagline" data-i18n="stagehand.tagline">Opens OBS and everything else your stream needs, in order, so nothing gets forgotten.</p>
+        <div class="app-name"><img src="img/voice.svg" alt="" width="40" height="40"><h2>Voice</h2></div>
+        <p class="tagline" data-i18n="voice.tagline">Shows who’s talking in your Discord call, right on your stream.</p>
         <dl class="points">
-          <dt data-i18n="stagehand.p1t">Started in order</dt>
-          <dd data-i18n="stagehand.p1">Each program starts when the previous one is ready. Ones already running are left alone.</dd>
-          <dt data-i18n="stagehand.p2t">A status board</dt>
-          <dd data-i18n="stagehand.p2">What's running, for how long, and what went wrong, with Start, Restart and Close.</dd>
-          <dt data-i18n="stagehand.p3t">A pre-flight check</dt>
-          <dd data-i18n="stagehand.p3">OBS, its WebSocket server, Discord, disk space and internet, before you go live.</dd>
-          <dt data-i18n="stagehand.p4t">Profiles and Stream Deck buttons</dt>
-          <dd data-i18n="stagehand.p4">One set for streaming, another for recording only, switched from a button.</dd>
+          <div>
+            <dt data-i18n="voice.p1t">Your pictures, or Discord avatars</dt>
+            <dd data-i18n="voice.p1">A different image for talking, idle, muted and deafened, so PNGtuber setups work too.</dd>
+          </div>
+          <div>
+            <dt data-i18n="voice.p2t">Templates you can tweak</dt>
+            <dd data-i18n="voice.p2">A row at the bottom, a side column, a squad grid, speech bubbles or only whoever’s talking.</dd>
+          </div>
+          <div>
+            <dt data-i18n="voice.p3t">No bot in your call</dt>
+            <dd data-i18n="voice.p3">It reads your voice channel through your own Discord app, on your PC.</dd>
+          </div>
         </dl>
-        <div class="get" data-repo="kosmik-stagehand">
-          <a class="btn primary dl" href="https://github.com/kosmik-code/kosmik-stagehand/releases/latest"><span data-i18n="dl">Download for Windows</span><small class="dl-meta"></small></a>
-          <a class="btn" href="https://github.com/kosmik-code/kosmik-stagehand#set-it-up" data-i18n="guide">Setup guide</a>
-          <a class="src" href="https://github.com/kosmik-code/kosmik-stagehand" data-i18n="src">Source code</a>
-        </div>
-        <p class="needs" data-i18n="stagehand.needs">Windows 10 or 11. Any OBS version.</p>
+        <p class="needs" data-i18n="voice.needs">Needs the Discord desktop app.</p>
       </div>
-      <figure class="shot"><img src="img/stagehand.png" alt="The Kosmik Stagehand status board: four programs running, with Restart and Close buttons" width="1280" height="528" loading="lazy"><figcaption data-i18n="stagehand.cap">OBS opened; everything in the Stream profile is up.</figcaption></figure>
+      <figure class="shot"><a href="img/voice.png"><img src="img/voice.png" alt="The Voice editor: the options on the left and a preview with four people on the right" width="2160" height="1290" loading="lazy"></a><figcaption data-i18n="voice.cap">The editor, with the preview faking a call.</figcaption></figure>
     </section>
 
-    <!-- ===================================================== Together -->
+    <section class="app wrap" id="programs"><span id="stagehand" class="anchor"></span>
+      <div class="app-text">
+        <div class="app-name"><img src="img/stagehand.svg" alt="" width="40" height="40"><h2 data-i18n="programs.name">Programs</h2></div>
+        <p class="tagline" data-i18n="programs.tagline">Opens everything your stream needs when OBS opens, and keeps an eye on it while you’re live.</p>
+        <dl class="points">
+          <div>
+            <dt data-i18n="programs.p1t">Started in order</dt>
+            <dd data-i18n="programs.p1">Each program starts when the previous one is ready. Ones already running are left alone.</dd>
+          </div>
+          <div>
+            <dt data-i18n="programs.p2t">A pre-flight check</dt>
+            <dd data-i18n="programs.p2">OBS, Discord, disk space, internet and your programs, before you go live.</dd>
+          </div>
+          <div>
+            <dt data-i18n="programs.p3t">Stream health</dt>
+            <dd data-i18n="programs.p3">The scene on air, bitrate, dropped frames, and which captures and overlays are active.</dd>
+          </div>
+        </dl>
+      </div>
+      <figure class="shot"><a href="img/programs.png"><img src="img/programs.png" alt="Programs: stream health at the top and four running programs below" width="2160" height="1290" loading="lazy"></a><figcaption data-i18n="programs.cap">Live for 46 minutes with everything in the Stream profile up.</figcaption></figure>
+    </section>
+
     <section class="together wrap">
-      <h2 data-i18n="together.title">They know about each other</h2>
-      <p data-i18n="together.p">You don't need all three, but they fit together. Set the Voice overlay to <em>Free box</em> and every Layouts layout can put it somewhere else. Stagehand has both of them as presets and can start them when OBS opens. They share one look (Studio, Daylight or Pixel) and both languages, use separate ports (7429, 7430, 7431), and their default hotkeys don't clash.</p>
+      <h2 data-i18n="together.title">One of everything</h2>
+      <p data-i18n="together.p">One tray icon, one OBS connection, one list of hotkeys, one update. If a section fails, it starts again by itself and the others keep going. Updates wait until you press the button, and are blocked while OBS says you’re streaming or recording.</p>
+      <div class="get again" data-repo="kosmik-suite">
+          <a class="btn primary dl" href="https://github.com/kosmik-code/kosmik-suite/releases/latest"><span data-i18n="dl">Download for Windows</span><small class="dl-meta"></small></a>
+          <a class="btn" href="https://github.com/kosmik-code/kosmik-suite#first-setup" data-i18n="guide">Setup guide</a>
+          <a class="src" href="https://github.com/kosmik-code/kosmik-suite" data-i18n="src">Source code</a>
+        </div>
     </section>
 
-    <!-- ===================================================== FAQ -->
     <section class="faq wrap" id="faq">
       <h2 data-i18n="faq.title">Questions people ask</h2>
 
       <details>
-        <summary data-i18n="faq.q1">Windows says it "protected your PC". Is this safe?</summary>
-        <p data-i18n="faq.a1">The installers aren't code-signed yet, so SmartScreen doesn't recognise them and shows that warning. Press <strong>More info → Run anyway</strong>. If you'd rather check first: each installer is built by GitHub Actions straight from the public code, and every build's log is in the repo's <em>Actions</em> tab.</p>
+        <summary data-i18n="faq.q1">Does it send my stream to several platforms?</summary>
+        <p data-i18n="faq.a1">No. Keep sending video the way you do now, with an OBS plugin or a restreaming service. Kosmik Suite takes care of everything around it: chat, titles, overlays, scenes and programs.</p>
       </details>
       <details>
-        <summary data-i18n="faq.q2">What's the catch?</summary>
-        <p data-i18n="faq.a2">None. No accounts, no ads, no subscription, no telemetry. The code is MIT licensed, so you can read it, change it or build it yourself. If you enjoy the tools and want to contribute something, there's a <a href="https://ko-fi.com/kosmikgg">Ko-fi</a>, but nothing is locked behind it.</p>
+        <summary data-i18n="faq.q2">I already use Kosmik Voice, Layouts or Stagehand. What happens to them?</summary>
+        <p data-i18n="faq.a2">The suite replaces them. When you first open it, it finds their settings and offers <em>Move everything here</em>. It closes the old apps, copies their settings and leaves the old folders as they are. Your OBS sources and docks keep the same addresses. The separate apps are still on GitHub: <a href="https://github.com/kosmik-code/kosmik-voice">Voice</a>, <a href="https://github.com/kosmik-code/kosmik-layouts">Layouts</a>, <a href="https://github.com/kosmik-code/kosmik-stagehand">Stagehand</a>.</p>
       </details>
       <details>
-        <summary data-i18n="faq.q3">Does anything leave my PC?</summary>
-        <p data-i18n="faq.a3">Only the update check: every few hours each app downloads a small <code>latest.json</code> from its GitHub release, and you can turn that off. The pages are served from <code>127.0.0.1</code> and refuse other websites. Voice talks to the Discord app on your PC; Layouts and Stagehand talk to OBS on your PC.</p>
+        <summary data-i18n="faq.q3">Do I need all of it?</summary>
+        <p data-i18n="faq.a3">No. Turn off the sections you don’t use in <em>Settings</em>. Their settings stay in case you want them later.</p>
       </details>
       <details>
-        <summary data-i18n="faq.q4">Why do I have to make a Discord app for Voice?</summary>
-        <p data-i18n="faq.a4">Discord only lets an app's owner read their voice channel locally; StreamKit gets around that because it's Discord's own. Making yours takes about five minutes, it's free, and nobody else sees it. The editor walks you through it.</p>
+        <summary data-i18n="faq.q4">Windows says it "protected your PC". Is this safe?</summary>
+        <p data-i18n="faq.a4">The installer isn’t code-signed yet, so SmartScreen doesn’t recognise it and shows that warning. Press <strong>More info → Run anyway</strong>. If you’d rather check first: the installer is built by GitHub Actions straight from the public code, and every build’s log is in the repo’s <em>Actions</em> tab.</p>
       </details>
       <details>
-        <summary data-i18n="faq.q5">Why a page in the browser instead of a window?</summary>
-        <p data-i18n="faq.a5">So nothing heavy stays loaded during your stream. Waiting in the tray, each app uses a few MB of memory; the page only runs while you have it open.</p>
+        <summary data-i18n="faq.q5">What’s the catch?</summary>
+        <p data-i18n="faq.a5">None. No Kosmik account, no ads, no subscription, no telemetry. The code is MIT licensed, so you can read it, change it or build it yourself. If you enjoy it and want to contribute something, there’s a <a href="https://ko-fi.com/kosmikgg">Ko-fi</a>, but nothing is locked behind it.</p>
       </details>
       <details>
-        <summary data-i18n="faq.q6">Mac or Linux?</summary>
-        <p data-i18n="faq.a6">Not for now. They lean on Windows for things like spotting which game or program is running and starting with your PC.</p>
+        <summary data-i18n="faq.q6">Does anything leave my PC?</summary>
+        <p data-i18n="faq.a6">Only what the features need. Your messages and title changes go out through your own Streamer.bot. Emotes and avatars load from their sites, Voice logs in to Discord, the pre-flight check tests your internet, and the app looks for new versions on GitHub. Your settings stay on your PC, and the pages only answer to programs on it.</p>
       </details>
       <details>
-        <summary data-i18n="faq.q7">Something broke, or I have an idea.</summary>
-        <p data-i18n="faq.a7">Open an issue on that app's GitHub page and say what happened. Each app keeps a log of its last run in <code>%APPDATA%\Kosmik &lt;app name&gt;</code>, which helps a lot.</p>
+        <summary data-i18n="faq.q7">Why do I have to make a Discord app for Voice?</summary>
+        <p data-i18n="faq.a7">Discord only lets an app’s owner read their voice channel locally; StreamKit gets around that because it’s Discord’s own. Making yours takes a few minutes, it’s free, and nobody else sees it. The editor walks you through it.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q8">Mac or Linux?</summary>
+        <p data-i18n="faq.a8">Not for now. It leans on Windows for things like spotting which game is running and starting with your PC.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q9">Something broke, or I have an idea.</summary>
+        <p data-i18n="faq.a9"><a href="https://github.com/kosmik-code/kosmik-suite/issues">Open an issue</a> and say what happened. The log in <code>%APPDATA%\Kosmik Suite\kosmik-suite.log</code> helps a lot; read it before you share it, in case it shows something private.</p>
       </details>
     </section>
   </main>
@@ -174,7 +240,7 @@
       <p class="foot-links">
         <a href="https://ko-fi.com/kosmikgg" data-i18n="foot.kofi">Support on Ko-fi</a>
         <a href="https://github.com/kosmik-code">GitHub</a>
-        <a href="https://github.com/kosmik-code/kosmik-code.github.io" data-i18n="foot.site">This page's source</a>
+        <a href="https://github.com/kosmik-code/kosmik-code.github.io" data-i18n="foot.site">This page’s source</a>
       </p>
     </div>
   </footer>
