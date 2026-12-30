@@ -15,7 +15,7 @@ const ES = {
   "overlays.p1t": "Qué trae",
   "overlays.p1": "Chat, mensaje destacado, encuestas, alertas, metas, últimos nombres, qué está sonando, cuenta regresiva, pantallas de inicio y pausa, créditos, marco de cámara y más.",
   "overlays.p2t": "Nueve estilos, y después tu toque",
-  "overlays.p2": "Colores, letra, opacidad, esquinas y animación, para todos o solo para uno.",
+  "overlays.p2": "Cada overlay elige el suyo: un chat Pixel puede ir al lado de un “qué está sonando” Bubble. Después cambiá colores, letra, opacidad, esquinas y animación.",
   "overlays.p3t": "Un idioma para cada uno",
   "overlays.p3": "Español, inglés o los dos, y lo elegís en cada overlay.",
   "overlays.p4t": "A OBS con un botón",
